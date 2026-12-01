@@ -1,0 +1,6 @@
+{
+  "name": "FrameFlow",
+  "description": "Interactive prototype creation studio for converting wireframes into animated flows, running usability tests, and refining designs with feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
